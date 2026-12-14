@@ -1,12 +1,12 @@
 <!-- Top Wave Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=180&section=header&text=Anukalp%20Jain&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20AI%20Engineer%20%7C%20Backend%2C%20Cloud-Native%20%26%20GenAI&descSize=18&descAlignY=60" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=180&section=header&text=Anukalp%20Jain&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20AI%20Engineer%20%E2%80%A2%20Backend%2C%20Cloud-Native%20%2B%20GenAI&descSize=18&descAlignY=60" width="100%" />
 </p>
 
 <!-- Animated Typing Intro -->
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=720&lines=Associate+Consultant+(SWE)+%40+Mercedes-Benz+R%26D+India;Architecting+Java+%26+Spring+Boot+Microservices+(500K%2B+req%2Fday);Building+Python%2C+LangChain+RAG+%26+Agentic+AI+Workflows;Shipping+React%2C+Angular%2C+AWS+%26+Kubernetes+in+Production" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=740&lines=Associate+Consultant+(SWE)+%40+Mercedes-Benz+R%2BD+India;Architecting+Java+%2B+Spring+Boot+Microservices+(500K%2B+req%2Fday);Building+Python%2C+LangChain+RAG+%2B+Agentic+AI+Workflows;Shipping+React%2C+Angular%2C+AWS+%2B+Kubernetes+in+Production" alt="Typing SVG" />
   </a>
 </p>
 
@@ -81,11 +81,11 @@ production_impact:
 
 <p align="center">
   <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" />
-  <img src="https://img.shields.io/badge/RAG_%26_Agentic_AI-6366F1?style=flat-square&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/RAG_%2B_Agentic_AI-6366F1?style=flat-square&logo=openai&logoColor=white" />
   <img src="https://img.shields.io/badge/OpenAPI_%2F_Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black" />
   <img src="https://img.shields.io/badge/OAuth2_%2F_JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white" />
   <img src="https://img.shields.io/badge/SonarQube-4E9BCD?style=flat-square&logo=sonarqube&logoColor=white" />
-  <img src="https://img.shields.io/badge/JUnit_%26_Jest-C21325?style=flat-square&logo=jest&logoColor=white" />
+  <img src="https://img.shields.io/badge/JUnit_%2B_Jest-C21325?style=flat-square&logo=jest&logoColor=white" />
 </p>
 
 ---
