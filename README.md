@@ -1,89 +1,123 @@
-<h1 align="center">Hi 👋, I'm Anukalp Jain</h1>
-<h3 align="center">Full Stack AI Engineer | Backend, Cloud-Native Microservices & GenAI</h3>
-
+<!-- Top Wave Banner -->
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=anukalp1723&label=Profile%20views&color=0e75b6&style=flat" alt="anukalp1723" />
-  <a href="https://linkedin.com/in/anukalp-jain" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:aanujain1@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=flat&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://instagram.com/anukalp1723" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=flat&logo=instagram&logoColor=white" alt="Instagram" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=180&section=header&text=Anukalp%20Jain&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20AI%20Engineer%20%7C%20Backend%2C%20Cloud-Native%20%26%20GenAI&descSize=18&descAlignY=60" width="100%" />
+</p>
+
+<!-- Animated Typing Intro -->
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=720&lines=Associate+Consultant+(SWE)+%40+Mercedes-Benz+R%26D+India;Architecting+Java+%26+Spring+Boot+Microservices+(500K%2B+req%2Fday);Building+Python%2C+LangChain+RAG+%26+Agentic+AI+Workflows;Shipping+React%2C+Angular%2C+AWS+%26+Kubernetes+in+Production" alt="Typing SVG" />
   </a>
 </p>
 
-<img align="right" alt="coding" width="340" src="https://user-images.githubusercontent.com/55389276/140866485-8fb1c876-9a8f-4d6a-98dc-08c4981eaf70.gif">
+<!-- Social & Profile Badges -->
+<p align="center">
+  <a href="https://linkedin.com/in/anukalp-jain" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:aanujain1@gmail.com">
+    <img src="https://img.shields.io/badge/Email_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://instagram.com/anukalp1723" target="_blank">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=anukalp1723&style=for-the-badge&color=0ea5e9&label=PROFILE+VIEWS" alt="Profile Views" />
+</p>
 
-### 👨‍💻 About Me
+---
 
-- 🏢 **Associate Consultant (Software Engineer)** at **Mercedes-Benz Research and Development India (MBRDI)**
-- ⚙️ Building scalable **Java & Spring Boot microservices**, **React/Angular/TypeScript** web apps, and **Python/LangChain RAG & Agentic AI** workflows
-- ☁️ Experienced with **AWS**, **Kubernetes**, **Docker**, **Redis/Valkey**, and **GitHub Actions CI/CD** quality gates
-- 🎓 **B.E. in Engineering** (9.1 CGPA) • **AWS Cloud Practitioner**
-- 📍 Based in **Bengaluru, India**
+### ⚡ `whoami.yaml`
+
+<img align="right" alt="coding" width="330" src="https://user-images.githubusercontent.com/55389276/140866485-8fb1c876-9a8f-4d6a-98dc-08c4981eaf70.gif">
+
+```yaml
+developer:
+  name: Anukalp Jain
+  role: Associate Consultant (Software Engineer)
+  company: Mercedes-Benz Research & Development India (MBRDI)
+  location: Bengaluru, India
+  education: B.E. in Engineering (9.1 CGPA)
+  certifications:
+    - AWS Cloud Practitioner Essentials
+
+engineering_focus:
+  - High-throughput Java 17+ & Spring Boot microservices
+  - Python, LangChain RAG & Agentic AI orchestration
+  - React, Angular & TypeScript full-stack platforms
+  - Distributed caching (Redis/Valkey), SQL tuning & Kubernetes
+
+production_impact:
+  scale: "500K+ daily requests across 24+ global markets"
+  latency_gain: "-30% peak API response time"
+  test_coverage: "Scaled from 20% -> 80%+ via CI/CD quality gates"
+```
 
 <br clear="right"/>
 
 ---
 
-### 💼 Experience
+### 🚀 Engineering Experience
 
-**Mercedes-Benz Research and Development India (MBRDI)** — *Associate Consultant (Software Engineer)*  
-`Oct 2024 – Present | Bengaluru, India`
-- **Cloud-Native Microservices (RZS):** Designed and scaled high-performance Java (17+) & Spring Boot RESTful microservices on AWS and Kubernetes serving **500K+ daily requests** across **24+ global markets** with strict OpenAPI validation and rate limiting.
-- **Database & Caching Optimization:** Tuned relational SQL execution plans and built parallel data-matching pipelines with **Redis/Valkey**, reducing peak API response latency by **30%**.
-- **GenAI / LLM Workflows & CI/CD (XOT):** Built internal **Python / LangChain RAG** and agentic orchestration pipelines with groundedness checks and human-in-the-loop verification; integrated AI coding workflows into **GitHub Actions** and **SonarQube** to boost test coverage from **20% to 80%+**.
-- **Full-Stack Delivery:** Developed reusable **React, Angular, and TypeScript** UI components backed by **OAuth2/JWT**-secured APIs.
+#### 🏢 **Mercedes-Benz Research and Development India (MBRDI)** — *Associate Consultant (Software Engineer)*
+`Oct 2024 – Present` • `Bengaluru, India`
 
-**Intellipaat** — *Software Developer Intern*  
-`Feb 2024 – Jul 2024 | Bengaluru, India`
-- Built reusable frontend components (**React, TypeScript, JavaScript, HTML/CSS**) and RESTful APIs backed by **SQL** and **MongoDB** in Agile sprints.
+* **Cloud-Native Microservices (RZS):** Engineered fault-tolerant **Java (17+) & Spring Boot** microservices on **AWS & Kubernetes**, handling **500K+ daily requests** across **24+ global markets** with `70 req/sec` rate limiting and strict OpenAPI contract validation.
+* **Database & Caching Performance:** Profiled relational SQL bottlenecks and built parallel data-matching pipelines backed by **Redis/Valkey**, slashing peak API latency by **30%**.
+* **GenAI / LLM & Agentic Workflows (XOT):** Built internal **Python / LangChain RAG** and agentic orchestration pipelines with prompt versioning, groundedness checks, and human-in-the-loop verification to automate log triage and technical docs.
+* **AI-Assisted CI/CD & Full-Stack UI:** Integrated AI coding workflows into **GitHub Actions** and **SonarQube** to lift test coverage from **20% to 80%+**, while delivering **React, Angular & TypeScript** interfaces secured with **OAuth2/JWT**.
 
----
+#### 💻 **Intellipaat** — *Software Developer Intern*
+`Feb 2024 – Jul 2024` • `Bengaluru, India`
 
-### 🛠️ Languages and Tools
-
-<p align="left">
-  <a href="https://www.java.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="40" height="40"/></a>
-  <a href="https://spring.io/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/spring/spring-original.svg" alt="Spring Boot" width="40" height="40"/></a>
-  <a href="https://www.python.org" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="40" height="40"/></a>
-  <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="40" height="40"/></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="40" height="40"/></a>
-  <a href="https://reactjs.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="40" height="40"/></a>
-  <a href="https://angular.io/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/angularjs/angularjs-original.svg" alt="Angular" width="40" height="40"/></a>
-  <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="40" height="40"/></a>
-  <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="40" height="40"/></a>
-  <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="40" height="40"/></a>
-  <a href="https://redis.io/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="40" height="40"/></a>
-  <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="Firebase" width="40" height="40"/></a>
-  <a href="https://aws.amazon.com/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="40" height="40"/></a>
-  <a href="https://www.docker.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="40" height="40"/></a>
-  <a href="https://kubernetes.io/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="40" height="40"/></a>
-  <a href="https://github.com/features/actions" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/githubactions/githubactions-original.svg" alt="GitHub Actions" width="40" height="40"/></a>
-  <a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="40" height="40"/></a>
-</p>
-
-**Core Stack & AI:** `LangChain` • `RAG & Agentic Workflows` • `OpenAPI / Swagger` • `OAuth2 / JWT` • `SonarQube` • `JUnit & Jest`
+* Built modular **React, TypeScript, JavaScript, HTML/CSS** UI components and RESTful APIs backed by **SQL** and **MongoDB** in fast-paced Agile sprints.
 
 ---
 
-### 🏆 Highlights & Certifications
-
-- **Rockstar Award (MBRDI)** — Recognized for end-to-end engineering ownership and production delivery
-- **AWS Cloud Practitioner Essentials** — AWS Training & Certification (Dec 2026)
-- **Hackathons:** Smart India Hackathon (SIH) National Finalist • Odisha Govt. Finalist • 2nd Prize, MBRDI Hack-Star • 3rd Place, BITS Hyderabad API Hackathon
-
----
-
-### 📊 GitHub Stats
+### 🛠️ Tech Arsenal
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=anukalp1723&show_icons=true&locale=en" alt="anukalp1723 stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=anukalp1723&show_icons=true&locale=en&layout=compact" alt="anukalp1723 top langs" height="165" />
+  <img src="https://skillicons.dev/icons?i=java,spring,py,ts,js,react,angular,tailwind,mysql,mongodb,redis,firebase,aws,docker,kubernetes,githubactions,git,postman&perline=9&theme=dark" alt="Tech Stack" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=anukalp1723&" alt="anukalp1723 streak" />
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" />
+  <img src="https://img.shields.io/badge/RAG_%26_Agentic_AI-6366F1?style=flat-square&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/OpenAPI_%2F_Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black" />
+  <img src="https://img.shields.io/badge/OAuth2_%2F_JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white" />
+  <img src="https://img.shields.io/badge/SonarQube-4E9BCD?style=flat-square&logo=sonarqube&logoColor=white" />
+  <img src="https://img.shields.io/badge/JUnit_%26_Jest-C21325?style=flat-square&logo=jest&logoColor=white" />
+</p>
+
+---
+
+### 🏆 Honors & Milestones
+
+| Recognition | Highlight |
+| :--- | :--- |
+| 🥇 **Rockstar Award (MBRDI)** | Recognized for exceptional engineering execution and end-to-end production ownership |
+| ☁️ **AWS Cloud Practitioner** | Certified in AWS Cloud Practitioner Essentials (Dec 2026) |
+| 🇮🇳 **Smart India Hackathon (SIH)** | National Finalist — Full-stack on-demand service platform with real-time tracking |
+| 🏛️ **Odisha Govt. Hackathon** | Finalist — Engineered the Alma-Link full-stack platform with Razorpay integration |
+| ⚡ **MBRDI Hack-Star & BITS API** | 2nd Prize at MBRDI Hack-Star • 3rd Place at BITS Hyderabad API Hackathon |
+
+---
+
+### 📊 GitHub Analytics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=anukalp1723&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" height="165" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=anukalp1723&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" height="165" alt="Top Languages" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=anukalp1723&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=anukalp1723&theme=tokyo-night&hide_border=true&bg_color=0D1117&area=true" width="95%" alt="Contribution Graph" />
+</p>
+
+<!-- Bottom Wave Footer -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=110&section=footer" width="100%" />
 </p>
